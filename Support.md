@@ -1,4 +1,4 @@
-Depends, pick a platform and send us a message!
+Pick a platform and send us a message!
 
 - [Twitter](https://www.twitter.com/VisAI_Official)
 - [Facebook](https://www.facebook.com/VisualisticAI)
