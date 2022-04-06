@@ -5,6 +5,7 @@
 With VisAI, you’ll have the tools and support you need to create your next AI with ease.
 
 ## Get Started
+- [FAQ](https://github.com/Official-VisAI/portal/wiki/FAQ)
 - [Documentation](https://ai.vis-foundation.com/docs)
 - [Community](https://github.com/Official-VisAI/portal/wiki/Community)
 - [Support](https://github.com/Official-VisAI/portal/wiki/Support)
