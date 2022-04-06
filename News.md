@@ -1,5 +1,3 @@
-## How can I keep up with News?
-
 **Matrix**
 - Visualistic Studios | `#Main:visualistic-studios.ems.host`
 - VisFoundation | `#VisFoundation:visualistic-studios.ems.host`
