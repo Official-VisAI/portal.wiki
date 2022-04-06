@@ -9,3 +9,7 @@ Join up!
 [VisFoundation](https://matrix.to/#/#VisFoundation:visualistic-studios.ems.host) | `#VisFoundation:visualistic-studios.ems.host`
 
 [VisAI](https://matrix.to/#/#visai:visualistic-studios.ems.host) | `#visai:visualistic-studios.ems.host`
+
+
+If you insist on using another platform, the cool thing about Matrix is that it can be bridged between many!
+- [Discord](https://discord.gg/FEnDUZ7rNK)
