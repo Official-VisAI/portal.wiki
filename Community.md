@@ -1,4 +1,4 @@
-Community is incredibly important to this project. VisAI is meant for everyone, and we want to make sure that everyone feels comfortable both using the tools & interacting with us. 
+Community is incredibly important to this project. VisAI is meant for everyone, and we want to make sure that everyone feels comfortable both using the tools & interacting. 
 
 We host our Community using [Matrix](https://www.Matrix.org) because Discord [has a history of randomly disabling accounts in good standing with no response from support](https://twitter.com/search?q=discord%20disabled) (this happened to us 😢). Not really a great platform to put effort into. [More here on someone who had a 100k+ community, Discord doesn't care.](https://twitter.com/Milk_Mango_Disc/status/1506339763531370499)
 
