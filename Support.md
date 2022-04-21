@@ -6,6 +6,9 @@ Pick a platform and send us a message!
 - [Telegram](https://t.me/VisFoundation_bot)
 - [Email](mailto:support@visfoundation.net)
 - [Live Chat](https://www.ai.vis-foundation.com)
+- Matrix (Coming Soon)
+- IRC (Coming Soon)
+- Discord (Coming Soon)
 
 **Unofficial Support** (Community Provided)
 - [Matrix](https://matrix.to/#/!fluPzgVoDcdLwKEuUp:visualistic-studios.ems.host)
