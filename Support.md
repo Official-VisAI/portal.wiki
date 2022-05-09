@@ -5,7 +5,6 @@ Pick a platform and send us a message!
 - [Facebook](https://www.facebook.com/VisAI.OfficialI)
 - [Telegram](https://t.me/VisFoundation_bot)
 - [Email](mailto:support@visfoundation.net)
-- [Live Chat](https://www.ai.vis-foundation.com)
 - Matrix (Coming Soon)
 - IRC (Coming Soon)
 - Discord (Coming Soon)
