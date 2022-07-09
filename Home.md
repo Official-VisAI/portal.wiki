@@ -4,7 +4,7 @@
 
 > [VisAI](https://www.ai.vis-foundation.com) is an AI Creation Framework using a custom theory for AI design called [The Behaviour Foundation](https://ai.vis-foundation.com/docs/the-behaviour-foundation). It provides a premium environment for developers creating AI in Unreal Engine. 
 
-> [The Behaviour Foundation](https://ai.vis-foundation.com/docs/the-behaviour-foundation) allows for truly expansive and complex AI without over-complication or limitations. The [AI Toolkit](https://ai.vis-foundation.com/docs/ai-toolkit) provides production ready AI functionality to you through modular functions, easily over-ridable for expansion with custom functionality. 
+> [The Behaviour Foundation](https://ai.vis-foundation.com/docs/the-behaviour-foundation) allows for truly expansive and complex AI without over-complication or limitations. The [AI Toolkit](https://ai.vis-foundation.com/docs/ai-toolkit) provides production ready AI functionality via a modular & easily extensible structure.
 
 ## Get Started
 - [FAQ](https://github.com/Official-VisAI/portal/wiki/FAQ)
