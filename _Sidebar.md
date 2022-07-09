@@ -1,3 +1,4 @@
+- [Home](https://github.com/Official-VisAI/portal/wiki)
 - [FAQ](https://github.com/Official-VisAI/portal/wiki/FAQ)
 - [Documentation](https://ai.vis-foundation.com/docs)
 - [Community](https://github.com/Official-VisAI/portal/wiki/Community)
