@@ -6,12 +6,25 @@
 
 > [The Behaviour Foundation](https://ai.vis-foundation.com/docs/the-behaviour-foundation) allows for truly expansive and complex AI without over-complication or limitations. The [AI Toolkit](https://ai.vis-foundation.com/docs/ai-toolkit) provides production ready AI functionality to you through modular functions, easily over-ridable for expansion with custom functionality. 
 
-## Get Started
-- [News](https://github.com/Official-VisAI/portal/wiki/en:News)
+## Overview
+
 - [Home](https://github.com/Official-VisAI/portal/wiki/en:Home)
-- [Community](https://github.com/Official-VisAI/portal/wiki/en:Community)
-- [Documentation](https://ai.vis-foundation.com/docs)
-- [Download](https://github.com/Official-VisAI/portal/wiki/en:Download)
 - [FAQ](https://github.com/Official-VisAI/portal/wiki/en:FAQ)
-- [Support](https://github.com/Official-VisAI/portal/wiki/en:Support)
+- [Download](https://github.com/Official-VisAI/portal/wiki/en:Download)
+- [Documentation](https://ai.vis-foundation.com/docs)
 - [Languages](https://github.com/Official-VisAI/portal/wiki/Languages)
+
+
+## Stay Updated
+- [News](https://github.com/Official-VisAI/portal/wiki/en:News)
+- [Public Roadmap](https://favro.com/organization/5d4b44e54423fc567600bb06/06e369078537e5858f0187ca)
+
+
+## Engage
+- [Community](https://github.com/Official-VisAI/portal/wiki/en:Community)
+- [Support](https://github.com/Official-VisAI/portal/wiki/en:Support)
+
+
+## Support the Framework
+- [Donations](https://www.vis-foundation.com/support-us/)
+- [Leave a Review ❤️](https://www.unrealengine.com/marketplace/en-US/profile/Visualistic+Studios)
