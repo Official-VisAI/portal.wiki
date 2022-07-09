@@ -4,3 +4,4 @@
 - [Community](https://github.com/Official-VisAI/portal/wiki/Community)
 - [Support](https://github.com/Official-VisAI/portal/wiki/Support)
 - [News](https://github.com/Official-VisAI/portal/wiki/News)
+- [Languages](https://github.com/Official-VisAI/portal/wiki/portal:Languages)
