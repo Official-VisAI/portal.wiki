@@ -7,11 +7,11 @@
 > [The Behaviour Foundation](https://ai.vis-foundation.com/docs/the-behaviour-foundation) allows for truly expansive and complex AI without over-complication or limitations. The [AI Toolkit](https://ai.vis-foundation.com/docs/ai-toolkit) provides production ready AI functionality to you through modular functions, easily over-ridable for expansion with custom functionality. 
 
 ## Get Started
-- [News](https://github.com/Official-VisAI/portal/wiki/News)
-- [Home](https://github.com/Official-VisAI/portal/wiki)
-- [Community](https://github.com/Official-VisAI/portal/wiki/Community)
+- [News](https://github.com/Official-VisAI/portal/wiki/en:News)
+- [Home](https://github.com/Official-VisAI/portal/wiki/en:Home)
+- [Community](https://github.com/Official-VisAI/portal/wiki/en:Community)
 - [Documentation](https://ai.vis-foundation.com/docs)
-- [Download](https://github.com/Official-VisAI/portal/wiki/Download)
-- [FAQ](https://github.com/Official-VisAI/portal/wiki/FAQ)
-- [Support](https://github.com/Official-VisAI/portal/wiki/Support)
+- [Download](https://github.com/Official-VisAI/portal/wiki/en:Download)
+- [FAQ](https://github.com/Official-VisAI/portal/wiki/en:FAQ)
+- [Support](https://github.com/Official-VisAI/portal/wiki/en:Support)
 - [Languages](https://github.com/Official-VisAI/portal/wiki/Languages)
