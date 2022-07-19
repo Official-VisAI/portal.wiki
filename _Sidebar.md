@@ -17,12 +17,10 @@
 
 
 ### Give
-- [Donations 🫶](https://www.vis-foundation.com/support-us/)
 - [Drop us a Suggestion 📨](https://github.com/Official-VisAI/portal/wiki/Community)
+- [Donations 🫶](https://www.vis-foundation.com/support-us/)
 - [Leave a Review ❤️](https://www.unrealengine.com/marketplace/en-US/profile/Visualistic+Studios)
-
-
 
 ***
 
-[![](https://discord.com/api/guilds/619036501031911435/widget.png)](https://discord.gg/FEnDUZ7rNK) 
+[![](https://discord.com/api/guilds/619036501031911435//widget.png?style=banner3)](https://discord.gg/FEnDUZ7rNK) 
