@@ -3,7 +3,7 @@ We host our Community using [Matrix](https://www.Matrix.org), which is then [bri
 **Community is incredibly important to this project**. VisFoundation is meant for everyone, and we want to make sure that everyone feels comfortable both using the tools & interacting. 
 
 ### **Join with what works for you:**
-- [Matrix](https://matrix.to/#/#VisFoundation:visualistic-studios.ems.host)
+- [Matrix](https://matrix.to/#/#VisFoundation:visualistic-studios.ems.host) (Temporarily Down, Moving Hosts)
 - [Telegram](https://t.me/VisFoundation)
 - IRC (Coming Soon)
 - [Discord](https://discord.gg/FEnDUZ7rNK) 
